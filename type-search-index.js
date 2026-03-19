@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"Manager","l":"Analytics"},{"p":"<Unnamed>","l":"CashierView"},{"p":"Manager","l":"Employees"},{"p":"ui","l":"Header"},{"p":"Manager","l":"Inventory"},{"p":"<Unnamed>","l":"Login"},{"p":"<Unnamed>","l":"Main"},{"p":"Manager","l":"ManagerView"},{"p":"Manager","l":"Menu"}];updateSearchResults();
